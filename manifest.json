@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Super 3",
+  "description": "Captura de pantalla, selector de colores y limpieza de caché",
+  "version": "1.0",
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "browsingData",
+    "storage",
+    "scripting"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "icons": {
+    "16": "icons/s3-16.png",
+    "48": "icons/s3-48.png",
+    "128": "icons/s3-128.png"
+  }
+}

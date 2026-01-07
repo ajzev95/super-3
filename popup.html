@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Super 3</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<div class="container">
+  <img src="icons/s3-128.png" alt="Super 3" class="logo">
+
+  <button id="btn-capture">📸 Captura de pantalla</button>
+  <button id="btn-color">🎨 Selector de colores</button>
+  <button id="btn-cache">🧹 Limpiar caché</button>
+
+  <div class="history">
+    <h4>Historial de colores</h4>
+    <ul id="color-list"></ul>
+  </div>
+
+  <button id="btn-clear-history">🗑️ Limpiar historial</button>
+
+  <div id="status-message" class="status hidden">
+    <span id="status-icon"></span>
+    <span id="status-text"></span>
+  </div>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
